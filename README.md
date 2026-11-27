@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Nabeel Ahmed Awan 👋
 
-<!--
-**Nabeel-Awan/Nabeel-Awan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior DevOps Engineer** based in Karachi, Pakistan, focused on automating
+builds and deployments and making releases boring (in the best way).
 
-Here are some ideas to get you started:
+## 🔧 What I work with
+- **Containers:** Docker
+- **CI/CD:** Jenkins
+- **Cloud:** AWS, Azure, Digital Ocean
+- **OS & Scripting:** Linux, Windows, Mac, Bash
+- **Version Control:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 About me
+I come from a background in SEO and retail operations management, which taught
+me how to manage processes, work under pressure, and collaborate across teams.
+I moved into DevOps because I enjoy solving problems through automation.
+
+## 🚧 Currently learning
+Kubernetes, Terraform and Python
+
+## 📫 Let's connect
+- Open to junior DevOps roles
+- LinkedIn: https://www.linkedin.com/in/nabeel-awan-02b621282/
